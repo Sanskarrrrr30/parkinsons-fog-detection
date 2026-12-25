@@ -42,7 +42,7 @@ To run it on your own computer instead, install the packages with `pip install -
 
 ## Known limits
 
-- **Sensor comparison:** the 1.00 scores in the sensor-combination section are not valid. The accelerometer column list includes the label column, so the model sees the answer. This section needs a rerun with the label removed. The later metrics table and second confusion matrix came from other runs and do not match the results above.
+- **Sensor comparison:** the 1.00 scores in the sensor-combination section are not valid. The accelerometer column list includes the label column, so the model sees the answer. The paper reports the same perfect scores for the accelerometer and its combinations, so those should not be relied on either. This section needs a rerun with the label removed. The later metrics table and second confusion matrix came from other runs and do not match the results above.
 - **Random split:** neighbouring samples from one patient can land in both training and test data. Testing on patients the model has never seen would be a stricter check.
 - **Windows:** sliding windows are plotted in the notebook, but the model is trained on individual samples.
 - This is a student research project, not a medical tool.
