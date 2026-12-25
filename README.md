@@ -5,10 +5,11 @@ Freezing of Gait (FoG) is a symptom of Parkinson's disease where a person sudden
 ## Paper
 
 **Freezing of Gait Detection in Parkinson's Disease Using Multi-modal Features and Support Vector Machine**
-Adrika Shukla, Krati Goyal, Sanskar Dewangan, Dr. A. Umamageswari
 IJIRT, Volume 12, Issue 11, April 2026. [Read the paper](https://ijirt.org/publishedpaper/IJIRT195446_PAPER.pdf)
 
-This is a team project. [Sanskarrrrr30](https://github.com/Sanskarrrrr30) worked on the data and research. The notebook was first uploaded to [Aaddrriikkaa15's repository](https://github.com/Aaddrriikkaa15/FOG-Detection-in-Parkinson-s-disease-using-SVM), and the original commits are kept here.
+**Team:** [Sanskar Dewangan](https://github.com/Sanskarrrrr30) (data and research), Adrika Shukla, Krati Goyal, Dr. A. Umamageswari
+
+The notebook was first uploaded to [Aaddrriikkaa15's repository](https://github.com/Aaddrriikkaa15/FOG-Detection-in-Parkinson-s-disease-using-SVM), and the original commits are kept here.
 
 ## How it works
 
