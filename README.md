@@ -2,7 +2,13 @@
 
 Freezing of Gait (FoG) is a symptom of Parkinson's disease where a person suddenly cannot step forward, which can cause falls. This project uses wearable sensor signals and a Support Vector Machine (SVM) to classify each moment as normal movement or freezing.
 
-This is a team project by [Sanskarrrrr30](https://github.com/Sanskarrrrr30), [Aaddrriikkaa15](https://github.com/Aaddrriikkaa15) and teammates. It was first uploaded to [Aaddrriikkaa15's repository](https://github.com/Aaddrriikkaa15/FOG-Detection-in-Parkinson-s-disease-using-SVM), and the original commits are kept here.
+## Paper
+
+**Freezing of Gait Detection in Parkinson's Disease Using Multi-modal Features and Support Vector Machine**
+Adrika Shukla, Krati Goyal, Sanskar Dewangan, Dr. A. Umamageswari
+IJIRT, Volume 12, Issue 11, April 2026. [Read the paper](https://ijirt.org/publishedpaper/IJIRT195446_PAPER.pdf)
+
+This is a team project. [Sanskarrrrr30](https://github.com/Sanskarrrrr30) worked on the data and research. The notebook was first uploaded to [Aaddrriikkaa15's repository](https://github.com/Aaddrriikkaa15/FOG-Detection-in-Parkinson-s-disease-using-SVM), and the original commits are kept here.
 
 ## How it works
 
@@ -14,7 +20,7 @@ This is a team project by [Sanskarrrrr30](https://github.com/Sanskarrrrr30), [Aa
 
 ## Results
 
-On the 100,000 test samples:
+From the main run in the notebook, on 100,000 test samples (the paper reports about 70% accuracy from a separate run):
 
 | Metric | Score |
 |---|---|
@@ -40,6 +46,13 @@ To run it on your own computer instead, install the packages with `pip install -
 - **Random split:** neighbouring samples from one patient can land in both training and test data. Testing on patients the model has never seen would be a stricter check.
 - **Windows:** sliding windows are plotted in the notebook, but the model is trained on individual samples.
 - This is a student research project, not a medical tool.
+
+## Data source
+
+The paper uses the Multimodal Dataset for Freezing of Gait Detection, recorded from 12 patients:
+
+- Zhang, W. et al. "Multimodal Data for the Detection of Freezing of Gait in Parkinson's Disease." *Scientific Data* 9, 606 (2022). https://doi.org/10.1038/s41597-022-01713-8
+- Li, H. "Multimodal dataset of freezing of gait in Parkinson's disease." Mendeley Data (2021). https://doi.org/10.17632/r8gmbtv7w2.3
 
 ## Built with
 
